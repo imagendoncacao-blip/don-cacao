@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Don Cacao | Tienda ARPROCAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">DC</span>
+      <span>
+        <strong>Don Cacao</strong>
+        <small>ARPROCAT Tumbes</small>
+      </span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Navegacion principal">
+      <a href="#tienda">Tienda</a>
+      <a href="#historia">Historia</a>
+      <a href="#turismo">Agro turismo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="cart-pill" type="button" data-open-cart>
+      Pedido <span data-cart-count>0</span>
+    </button>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-cacao.jpg" alt="Productos artesanales Don Cacao">
+      </div>
+      <div class="hero-panel">
+        <p class="eyebrow">Tienda artesanal 2026</p>
+        <h1>Chocolate tumbesino directo a tu mesa</h1>
+        <p>Elige productos Don Cacao, arma tu pedido y coordina la compra por WhatsApp con ARPROCAT.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#tienda">Comprar ahora</a>
+          <a class="btn ghost" href="https://wa.me/51980776693?text=Hola%20Don%20Cacao,%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </div>
+        <div class="trust-row" aria-label="Datos destacados">
+          <span>100% artesanal</span>
+          <span>Origen Tumbes</span>
+          <span>Pedidos por WhatsApp</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="tienda" class="shop section">
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow">Compra en linea</p>
+          <h2>Productos Don Cacao</h2>
+          <p>Selecciona una presentacion, agrega cantidades y envia tu pedido listo por WhatsApp.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filtrar productos">
+          <button class="filter-btn active" type="button" data-filter="todos">Todos</button>
+          <button class="filter-btn" type="button" data-filter="cacao">Cacao</button>
+          <button class="filter-btn" type="button" data-filter="dulces">Dulces</button>
+          <button class="filter-btn" type="button" data-filter="bebidas">Bebidas</button>
+        </div>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="historia" class="story section">
+      <div class="story-card">
+        <p class="eyebrow">Quienes somos</p>
+        <h2>ARPROCAT transforma cacao de Tumbes en experiencias y productos artesanales</h2>
+        <p>ARPROCAT es la Asociacion Regional de Productores de Cacao Tumbes. Desde Villa Una de Gato, Papayal, Zarumilla, trabaja para valorar el cacao de la region y compartirlo bajo la marca Don Cacao.</p>
+        <p>Su propuesta une produccion, fermentacion, secado, transformacion y degustacion. Por eso la marca no solo vende chocolate: tambien abre sus espacios para que visitantes aprendan el proceso del cacao al chocolate tumbesino.</p>
+      </div>
+      <div class="milestones">
+        <article>
+          <strong>01</strong>
+          <h3>Marca con origen</h3>
+          <p>Don Cacao representa productos artesanales hechos en Tumbes con identidad local.</p>
+        </article>
+        <article>
+          <strong>02</strong>
+          <h3>Catalogo variado</h3>
+          <p>Polvo de cacao, chocotejas, cremas, tabletas, chocolate para taza, trufas y licor artesanal.</p>
+        </article>
+        <article>
+          <strong>03</strong>
+          <h3>Aprendizaje vivencial</h3>
+          <p>Recorridos educativos por areas de recepcion, fermentacion, secado y transformacion.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="turismo" class="tourism">
+      <img src="assets/agroturismo.jpg" alt="Agro turismo vivencial en ARPROCAT">
+      <div class="tourism-copy">
+        <p class="eyebrow">Agro turismo vivencial</p>
+        <h2>Visita la finca y aprende el proceso completo</h2>
+        <p>Reserva una experiencia para colegios, familias o grupos. Conoce variedades de cacao, fermentacion, secado, transformacion, degustacion, tienda y foto grupal.</p>
+        <div class="tour-options">
+          <button type="button" data-tour="Experiencia basica - S/2 por persona">Basica S/2</button>
+          <button type="button" data-tour="Experiencia formativa - S/1.50 por estudiante">Formativa S/1.50</button>
+          <button type="button" data-tour="Experiencia intermedia - S/8 por persona">Intermedia S/8</button>
+          <button type="button" data-tour="Super experiencia - desde S/15 por persona">Super experiencia</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact section">
+      <div>
+        <p class="eyebrow">Contacto y entrega</p>
+        <h2>Coordina tu pedido con Don Cacao</h2>
+        <p>La compra se confirma por WhatsApp. ARPROCAT te indicara disponibilidad, forma de entrega y pago segun tu pedido.</p>
+      </div>
+      <div class="contact-box">
+        <p><strong>Direccion:</strong> Carretera a Papayal Km 7.5, Villa Una de Gato, Papayal, Zarumilla, Tumbes.</p>
+        <p><strong>Celular:</strong> 980 776 693</p>
+        <p><strong>Correo:</strong> arprocat@gmail.com / gerenciaarprocat@gmail.com</p>
+        <p><strong>RUC:</strong> 20525203558</p>
+        <a class="btn primary full" href="https://wa.me/51980776693?text=Hola%20Don%20Cacao,%20quiero%20informacion%20sobre%20sus%20productos." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">Tu pedido</p>
+        <h2>Carrito Don Cacao</h2>
+      </div>
+      <button class="icon-btn" type="button" data-close-cart aria-label="Cerrar carrito">x</button>
+    </div>
+    <div class="cart-items" data-cart-items>
+      <p class="empty-cart">Aun no agregas productos.</p>
+    </div>
+    <div class="cart-footer">
+      <label for="delivery-note">Datos para coordinar entrega</label>
+      <textarea id="delivery-note" rows="3" placeholder="Ejemplo: Estoy en Tumbes, quisiera coordinar entrega para manana."></textarea>
+      <div class="cart-total">
+        <span>Total estimado</span>
+        <strong data-cart-total>S/0</strong>
+      </div>
+      <a class="btn whatsapp full disabled" data-whatsapp-order href="#" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
+      <button class="link-btn" type="button" data-clear-cart>Vaciar pedido</button>
+    </div>
+  </aside>
+  <div class="cart-backdrop" data-close-cart></div>
+
+  <a class="floating-whatsapp" href="https://wa.me/51980776693?text=Hola%20Don%20Cacao,%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WhatsApp</a>
+
+  <footer>
+    <p>Don Cacao - Productos artesanales de cacao peruano.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
